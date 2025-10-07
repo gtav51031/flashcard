@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقات الكلمات الإنجليزية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>بطاقات الكلمات الإنجليزية</h1>
+        <div class="flashcard-container">
+            <div class="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <p id="word">Word</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <p id="translation">الترجمة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="navigation">
+            <button id="prevBtn">السابق</button>
+            <button id="nextBtn">التالي</button>
+        </div>
+        <div class="add-card-container">
+            <h2>إضافة بطاقة جديدة</h2>
+            <input type="text" id="newWord" placeholder="الكلمة بالإنجليزية">
+            <input type="text" id="newTranslation" placeholder="الترجمة بالعربية">
+            <button id="addBtn">إضافة</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
